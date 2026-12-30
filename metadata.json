@@ -1,0 +1,6 @@
+{
+  "name": "Lamvo",
+  "description": "الموقع التعريفي الرسمي لتطبيق Lamvo — عالم البث المباشر، الغرف الصوتية التفاعلية، والمكالمات المدفوعة الخاصة بأمان وخصوصية.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
